@@ -1,0 +1,39 @@
+/* ===== General spacing ===== */
+section {
+  scroll-margin-top: 0px; /* so anchor links don't hide behind navbar */
+}
+
+/* ===== Project cards ===== */
+.project-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== Project title (clickable) ===== */
+.project-title {
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.project-title:hover {
+  color: #0d6efd; /* Bootstrap primary blue */
+}
+
+/* ===== Portfolio section background transition ===== */
+#portfolio {
+  transition: background-color 0.3s ease;
+}
+
+/* ===== Contact form focus effect ===== */
+#contact .form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.4);
+}
+
+/* ===== Button hover ===== */
+.btn-primary:hover {
+  background-color: #0b5ed7;
+}
